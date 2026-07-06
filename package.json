@@ -1,0 +1,18 @@
+{
+  "name": "javascript-behind-the-scenes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A hands-on course for understanding how JavaScript works under the hood, taught across six seniority levels.",
+  "keywords": [
+    "javascript",
+    "learning",
+    "internals",
+    "v8",
+    "event-loop",
+    "closures"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "node -e \"console.log('Run a lesson example directly, e.g.:\\n  node 01-how-javascript-works/01-engine-and-runtime/examples/1-new-junior.js')\""
+  }
+}
